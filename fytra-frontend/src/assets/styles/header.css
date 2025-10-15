@@ -1,0 +1,108 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #94520782;
+  padding: 1rem 2rem;
+  color: white;
+}
+
+.header h2 {
+  margin: 0;
+}
+
+.header nav a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  margin-left: 1rem;
+}
+
+.header nav a:hover {
+  text-decoration: underline;
+}
+
+.header nav button {
+  background: none;
+  border: none;
+  color: rgb(0, 0, 0);
+  margin-left: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.header nav button:hover {
+  text-decoration: underline;
+}
+
+.user-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.user-icon,
+.logout-btn img {
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.logout-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.logout-btn:hover img {
+  opacity: 0.7;
+}
+
+.cart-link {
+  position: relative;
+  display: inline-block;
+}
+
+.cart-icon {
+  width: 28px;
+  height: 28px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+}
+
+.header nav a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  margin-left: 1rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Hover effect: brighten the link */
+.header nav a:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: white;
+  text-decoration: none;
+}
+
+/* Active page style */
+.header nav a.active {
+  background-color: rgba(255, 255, 255, 0.6);
+  color: #000;
+  font-weight: bold;
+}

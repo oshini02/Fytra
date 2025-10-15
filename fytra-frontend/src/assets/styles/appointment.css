@@ -1,0 +1,113 @@
+.appointment-container {
+  background-color: #fbeee6;
+  padding: 40px;
+  font-family: 'Georgia', serif;
+  height: 600px;
+}
+
+.appointment-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.text-section {
+  flex: 1;
+  margin-right: 40px;
+}
+
+.text-section h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #444;
+}
+
+.highlight-stress {
+  color: #d88a6b;
+}
+
+.highlight-help {
+  color: #e67c73;
+}
+
+.sub-text {
+  font-size: 14px;
+  color: #777;
+  margin: 10px 0 20px;
+}
+
+.stress-box {
+  background: white;
+  border-radius: 10px;
+  padding: 20px 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.stress-box h2 {
+  font-size: 20px;
+  color: #933;
+  margin-bottom: 15px;
+}
+
+.stress-type {
+  font-weight: bold;
+}
+
+.stress-type.health {
+  color: #3a7f1b;
+}
+
+.stress-type.physical {
+  color: #a87932;
+}
+
+.stress-type.mental {
+  color: #c0392b;
+}
+
+.stress-box p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #444;
+}
+
+.appointment-btn {
+  margin-top: 20px;
+  background: #5a2c2c;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.appointment-btn:hover {
+  background: #3d1d1d;
+}
+
+.image-section {
+  flex: 1;
+  text-align: center;
+  height: 500px;
+  border-radius: 10px;
+  background-image: url("../../../public/images/yoga.jpg"); 
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.chat-btn {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background: #5a2c2c;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}

@@ -1,0 +1,65 @@
+.workout-container {
+  background-image: url('/public/images/gym-bg.jpg'); 
+  background-size: cover;
+  background-position: center;
+  height: 92.3vh;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 3rem;
+  border-radius: 15px;
+  color: white;
+  max-width: 800px;
+  text-align: center;
+  
+}
+
+.overlay h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+.overlay p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.overlay button {
+  padding: 0.8rem 1.5rem;
+  background-color: #542e1c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.overlay button:hover {
+  background-color: #32190e;
+}
+
+.modal-content{
+  height: 500px;
+}
+
+.close-btnw{
+
+  width: 500px !important;
+ margin-top: 10px !important;
+  align-items: center !important;
+  margin-left: 5px;
+  text-align: center !important;
+  height: 40px;
+  background-color: brown !important;
+}

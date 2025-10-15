@@ -1,0 +1,115 @@
+.checkout-container {
+  min-height: 75vh;
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f8f8f8;
+ 
+}
+
+.checkout-header {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 700px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.back-btn {
+  position: absolute;
+  left: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.checkout-header h1 {
+  width: 100%;
+  text-align: center;
+  color: brown;
+  margin: 0;
+}
+
+.checkout-content {
+  display: flex;
+  justify-content: center;
+  width: 1000px;
+  /* max-width: 1000px; */
+  
+}
+
+.checkout-form {
+  background-color: white;
+  width: 1005;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checkout-form h2 {
+  margin-bottom: 10px;
+  color: brown;
+  text-align: center;
+}
+
+.checkout-form input {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.checkout-form ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.checkout-form li {
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 16px;
+}
+
+.checkout-form p {
+  font-size: 18px;
+  font-weight: bold;
+  text-align: right;
+}
+
+.checkout-form button {
+  padding: 14px;
+  background-color: brown;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.checkout-form button:hover {
+  background-color: #a0522d;
+}
+
+.ant-card-body{
+  width: 400px;
+}
+
+/* For smaller screens */
+@media (max-width: 768px) {
+  .checkout-form {
+    padding: 20px;
+  }
+  .checkout-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
